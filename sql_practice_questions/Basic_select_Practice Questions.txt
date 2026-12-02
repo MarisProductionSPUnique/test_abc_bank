@@ -1,0 +1,49 @@
+1. Display all columns from the EMPLOYEES table.
+
+2. Display only the EMPLOYEE_ID, FIRST_NAME, and LAST_NAME columns from the EMPLOYEES table.
+
+3.Display the FIRST_NAME, SALARY, and HIRE_DATE of all employees.
+
+4.Display the EMPLOYEE_ID, JOB_ID, and DEPARTMENT_ID of all employees.
+
+5.Display the DEPARTMENT_ID and DEPARTMENT_NAME from the DEPARTMENTS table.
+
+6.Display all employees ordered by SALARY in ascending order.
+
+7.Display all employees ordered by FIRST_NAME in ascending order.
+
+8.Display all employees ordered by HIRE_DATE in descending order.
+
+9.Display the FIRST_NAME and SALARY ordered by SALARY in descending order.
+
+10.Display all employees ordered by DEPARTMENT_ID and then by FIRST_NAME.
+
+11.Display the FIRST_NAME, LAST_NAME, and JOB_ID ordered by JOB_ID and LAST_NAME.
+
+12.Display all employees ordered by MANAGER_ID with NULL values appearing first.
+
+13.Display all employees ordered by COMMISSION_PCT with NULL values appearing last.
+
+14.Display the EMPLOYEE_ID, FIRST_NAME, and SALARY using the table alias E.
+
+15.Display all columns from the EMPLOYEES table using the table alias EMP.
+
+16.Display the DEPARTMENT_ID and DEPARTMENT_NAME using the table alias D.
+
+17.Display the FIRST_NAME as Employee_Name.
+
+18.Display the SALARY as Monthly_Salary.
+
+19.Display the HIRE_DATE as Joining_Date.
+
+20.Display the FIRST_NAME, SALARY, and SALARY + 1000 as Increased_Salary.
+
+21.Display the FIRST_NAME, SALARY, and SALARY - 500 as Reduced_Salary.
+
+22.Display the FIRST_NAME, SALARY, and SALARY * 2 as Double_Salary.
+
+23.Display the FIRST_NAME, SALARY, and SALARY / 2 as Half_Salary.
+
+24.Display the FIRST_NAME, SALARY, and the Annual Salary (SALARY × 12) as Annual_Salary.
+
+25.Display the FIRST_NAME, SALARY, SALARY * 2 as Double_Salary, and SALARY * 3 as Triple_Salary, ordered by SALARY in descending order.
